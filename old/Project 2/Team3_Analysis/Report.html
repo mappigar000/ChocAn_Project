@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Team 3 Report</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+	table {
+  		font-family: Times New Roman, serif;
+  		border-collapse: collapse;
+  		width: 100%;
+	}
+	td, th {
+  		border: 1px solid #dddddd;
+  		text-align: left;
+  		padding: 8px;
+	}
+	tr:nth-child(even) {
+  		background-color: #dddddd;
+	}
+	h1{
+		text-align: center;
+	}
+    h2{
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+    <div class="Groupmates">
+    	<h1>Group Member Table </h1>
+        <table id="header-table">
+            <tr bgcolor= #797FD7 style="color: white">
+                <th>Student Name</th>
+                <th>Student Email</th>
+                <th>CWID</th>
+                <th>Hours</th>
+            </tr>
+            <tr>
+                <td>Bradley Hicks</td>
+                <td>bjhicks@crimson.ua.edu</td>
+                <td>12193587</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Matthew Carter</td>
+                <td>mcarter7@crimson.ua.edu</td>
+                <td>12035361</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Gates Arnold (Submitter)</td>
+                <td>gearnold1@crimson.ua.edu</td>
+                <td>12340581</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Jarl Evanson</td>
+                <td>jeevanson@crimson.ua.edu</td>
+                <td>12346807</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Lucy Bonhaus</td>
+                <td>lcbonhaus@crimson.ua.edu</td>
+                <td>12057054</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Garrett Mappin</td>
+                <td>gjmappin@crimson.ua.edu</td>
+                <td>12148841</td>
+                <td>20</td>
+            </tr>
+        </table>
+    </div>
+        
+    
+	<hr />
+    <div class="tasks">
+    	<h1>Task Distribution Table </h1>
+        <table id="task-distributor">
+            <tr bgcolor= #797FD7 style="color: white">
+                <th>Student Name</th>
+                <th>Tasks Completed</th>
+                <th>Percentage Contributed</th>
+            </tr>
+            <tr>
+                <td>Bradley Hicks</td>
+                <td>Created and organized files for new project, created titles and structure, did update reports and add/remove members/providers activity diagrams</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Matthew Carter</td>
+                <td>Helped with the activity diagrams</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Gates Arnold</td>
+                <td>Created main activity and stereotype diagrams, did &lt;includes&gt activity diagrams, organized report</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Jarl Evanson</td>
+                <td>Created <bold>Generate/Use Member Report</bold>, <bold>Generate/Use Member Report</bold>, and <bold>Run Accounting Procedure</bold></td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Lucy Bonhaus</td>
+                <td> Wrote paragraph analysis, fixed syntax, helped with diagrams</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Garrett Mappin</td>
+                <td>Created activity diagrams</td>
+                <td>16.7%</td>
+            </tr>
+        </table>
+    </div>
+	
+	<hr />
+	<div class="diagram">
+		<h1>Bitbucket Commits<h1>
+        <img src="BitbucketStats.png" Width = "1000">
+    </div>
+    <hr />
+    <div class="paragraph">
+    	<h1> Analysis Description </h1>
+        <p>Many different ChocAn sections will be computerized, such as the billing process, records, and the member denial/authentication. The ChocAn Data Center is where the majority of the member data is stored and it is responsible for computerizing many of these processes. Examples of hardware needed for this system include: card readers, keyboards, and monitors. The ChocAn system interacts with Acme Accounting Services to carry out EFT transactions. Many different actors interact with the system including members and providers. Providers interact by accessing the provider directory and members interact with the terminals by submitting their numbers and codes to log in.
+        </p>
+    </div>
+    <hr />
+    <div class="diagram">
+    	<h1>Class Diagram<h1>
+        <img src="BradleyHicksTeam3StereotypeDiagram.png" Width = "1200">
+    </div>
+
+    <h2>Use Case Activity Diagrams</h2>
+    <h3>Receive/Provide Health Care Services (&lt;include&gt; Validate Member/Provider)</h3>
+    <img src="Team3ReceiveProvideHC.png" Width = "350">
+    <h3>Generate/Use EFT report (&lt;include&gt; Run Accounting Procedure)</h3>
+    <img src="Team3GenerateUseEFT.png" Width = "350">
+    <h3>Use Provider Directory</h3>
+    <img src="UseProviderDirectoryActivityDiagram.png" Width = "500">
+    <h3>Bill ChocAn (&lt;include&gt; Use Provider Directory)</h3>
+    <img src="BillChocAnActivityDiagram.png" Width = "250">
+    <h3>Update/View Summary Report (&lt;include&gt; Run Accounting Procedure)</h3>
+    <img src="ViewSummaryReportActivityDiagram.png" Width = "250">
+    <h3>Add Members/Providers</h3>
+    <img src="AddMembers_ProvidersActivity.png" Width = "500">
+    <h3>Remove Members/Providers</h3>
+    <img src="RemoveMembers_ProvidersActivity.png" Width = "500">
+    <h3>Update Records</h3>
+    <img src="UpdateRecordsActivity.png" Width = "500">
+    <h3>Generate/Use Member Report</h3>
+    <img src="GenerateUseMemberReport.png" Width = "500">
+    <h3>Generate/Use Provider Report</h3>
+    <img src="GenerateUseProviderReport.png" Width = "500">
+    <h3>Run Accounting Procedure</h3>
+    <img src="RunAccountingProcedure.png" Width = "500">
+</div>
+<hr />
+</body>
+
+</html>

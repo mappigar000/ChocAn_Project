@@ -1,0 +1,23 @@
+# Compiled Java class files
+*.class
+
+# Don't save the build directory
+/build/
+
+# Don't save the release directory
+/release/
+
+.vscode
+/.metadata/
+
+# Don't save default database directory
+save_data/
+
+# Don't save eclipse output directory
+bin/
+
+# Don't save downloaded library artifacts
+lib/
+
+# Dont' save JUnit results
+junit/

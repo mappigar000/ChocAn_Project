@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Team 3 Report</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table {
+            font-family: Times New Roman, serif;
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        td,
+        th {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #dddddd;
+        }
+
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="Groupmates">
+        <h1>Group Member Table </h1>
+        <table id="header-table">
+            <tr bgcolor=#797FD7 style="color: white">
+                <th>Student Name</th>
+                <th>Student Email</th>
+                <th>CWID</th>
+                <th>Hours</th>
+            </tr>
+            <tr>
+                <td>Bradley Hicks</td>
+                <td>bjhicks@crimson.ua.edu</td>
+                <td>12193587</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>Matthew Carter (Submitter)</td>
+                <td>mcarter7@crimson.ua.edu</td>
+                <td>12035361</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>Gates Arnold</td>
+                <td>gearnold1@crimson.ua.edu</td>
+                <td>12340581</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>Jarl Evanson</td>
+                <td>jeevanson@crimson.ua.edu</td>
+                <td>12346807</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>Lucy Bonhaus</td>
+                <td>lcbonhaus@crimson.ua.edu</td>
+                <td>12057054</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>Garrett Mappin</td>
+                <td>gjmappin@crimson.ua.edu</td>
+                <td>12148841</td>
+                <td>30</td>
+            </tr>
+        </table>
+    </div>
+
+
+    <hr />
+    <div class="tasks">
+        <h1>Task Distribution Table </h1>
+        <table id="task-distributor">
+            <tr bgcolor=#797FD7 style="color: white">
+                <th>Student Name</th>
+                <th>Tasks Completed</th>
+                <th>Percentage Contributed</th>
+            </tr>
+            <tr>
+                <td>Bradley Hicks</td>
+                <td>Contributed main diagram, 2 sequences diagrams, and created the format and design for this project's
+                    html doc</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Matthew Carter</td>
+                <td>Helped with sequence diagrams, did own class diagram, fixed small formatting issues</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Gates Arnold</td>
+                <td>Did sequence diagrams, HTML formatting, own class diagram</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Jarl Evanson</td>
+                <td>Did sequences diagrams of Run Accounting Procedure, Generate/Use Provider Report, and Generate/Use
+                    Member Report</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Lucy Bonhaus</td>
+                <td>Wrote Update Record sequence diagram, wrote paragraph, fixed syntax</td>
+                <td>16.7%</td>
+            </tr>
+            <tr>
+                <td>Garrett Mappin</td>
+                <td>Made Sequence Diagrams</td>
+                <td>16.7%</td>
+            </tr>
+        </table>
+    </div>
+
+    <hr />
+    <div class="diagram">
+        <h1>Bitbucket Commits<h1>
+                <img src="Bitbucket Statistics.png">
+    </div>
+    <hr />
+    <div class="diagram">
+        <h1>Class Diagram<h1>
+                <img src="Team3ClassDiagram.png">
+    </div>
+    <hr />
+    </div>
+    <div class="paragraph">
+        <h1>Coupling/Cohesion Analysis</h1>
+        <p> Our design is very well put together considering there are little to no cohesion or coupling errors. 
+            Our classes are well-defined and have high cohesion considering they have no unrelated elements. This means
+            our design is easy to comprehend and maintain. Each element has a purpose and that is clearly stated. Most
+            of our classes only have one association, making them independent. Also, our design represents a low coupling
+            design meaning our classes are loosely connected making it easy for us to change anything if
+            needed. Our system is flexible, which is a good quality for it to have. Both of these qualities mean our
+            software is unlikely to encounter an error, and if we do, we will be able to easily fix it.
+        </p>
+    </div>
+    <hr />
+    <div class="diagram">
+        <h1>Sequence Diagrams<h1>
+    </div>
+
+    <h3>Receive/Provide Health Care Services (&lt;include&gt; Validate Member/Provider)</h3>
+    <img src="Team3SeqReceiveProvideHC.png" Width="500">
+    <h3>Generate/Use EFT report (&lt;include&gt; Run Accounting Procedure)</h3>
+    <img src="Team3SeqGenerateUseEFT.png" Width="500">
+    <h3>Use Provider Directory</h3>
+    <img src="UseProviderDirectorySequence.png" Width="500">
+    <h3>Bill ChocAn (&lt;include&gt; Use Provider Directory)</h3>
+    <img src="Team3SeqBillChocAn.png" Width = "500">
+    <h3>Update/View Summary Report (&lt;include&gt; Run Accounting Procedure)</h3>
+    <img src="ViewSummaryReportSequence.png" Width="500">
+    <h3>Add Members/Providers</h3>
+    <img src="Team3SeqAddMembersProviders.png" Width="500">
+    <h3>Remove Members/Providers</h3>
+    <img src="Team3SeqRemoveMembersProviders.png" Width="500">
+    <h3>Update Records</h3>
+    <img src="Team3SeqUpdateRecord.png" Width = "500">
+    <img src="" Width="500">
+    <h3>Generate/Use Member Report</h3>
+    <img src="Team3GenerateUseMemberReport.png" Width="500">
+    <h3>Generate/Use Provider Report</h3>
+    <img src="Team3GenerateUseProviderReport.png" Width="500">
+    <h3>Run Accounting Procedure</h3>
+    <img src="Team3RunAccountingProcedure.png" Width="500">
+    </div>
+    <hr />
+</body>
+
+</html>
